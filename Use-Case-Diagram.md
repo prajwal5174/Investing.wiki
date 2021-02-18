@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/prajwal5174/Investing/main/pics/use-case-2.png)
